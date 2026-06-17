@@ -4,6 +4,17 @@ export const books = [
             "novel",
         ],
         'title': {
+            'name': 'The Last Temptation of Christ',
+        },
+        'author': {
+            'name': 'Nikos Kazantzakis'
+        }
+    },
+    {
+        'tags': [
+            "novel",
+        ],
+        'title': {
             'name': 'Echopraxia',
         },
         'author': {
