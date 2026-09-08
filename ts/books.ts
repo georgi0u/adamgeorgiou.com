@@ -18,6 +18,28 @@ export interface Book {
 export const books: Book[] = [
     {
         'tags': [
+            "non-fiction",
+        ],
+        'title': {
+            'name': 'The Scent of Time: A Philosophical Essay on the Art of Lingering',
+        },
+        'author': {
+            'name': 'Byung-Chul Han'
+        }
+    },
+    {
+        'tags': [
+            "non-fiction",
+        ],
+        'title': {
+            'name': 'The Burnout Society',
+        },
+        'author': {
+            'name': 'Byung-Chul Han'
+        }
+    },
+    {
+        'tags': [
             "novel",
         ],
         'title': {
