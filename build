@@ -75,7 +75,7 @@ if [ -z "$1" ] || [ "$1" == 'html' ]
 then
     echo "HTML minifier."
     for file in `ls html`;
-    do cat "html/$file" | npx html-minifier --collapse-whitespace --remove-comments --remove-optional-tags --remove-redundant-attributes --remove-script-type-attributes --remove-tag-whitespace --use-short-doctype --minify-css true --minify-js true > $file;
+    do cat "html/$file" | ./node_modules/.bin/html-minifier --collapse-whitespace --ignore-custom-comments '["^!","^\\s*#","^\\[if\\s","\\[endif\\]$"]' --remove-comments --remove-optional-tags --remove-redundant-attributes --remove-default-type-attributes --remove-tag-whitespace --use-short-doctype --minify-css true --minify-js true > $file;
     done;
     echo "Done."
 fi
